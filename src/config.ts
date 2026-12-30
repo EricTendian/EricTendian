@@ -139,6 +139,15 @@ I get to do some cool stuff with software-defined radios there.`, // Markdown is
     description: `Lately I've been focused on site reliability and developer experience in my work, but I've worked up and down the stack to get the job done. For more detail, <a href="https://drive.google.com/file/d/1un2ZW3b7Ag4JSu54GlgFwWSjpBF2Fly7/view?usp=sharing" class="font-semibold hover:!opacity-60 transition-opacity">check out my full resume.</a>`, // Markdown is supported
     items: [
       {
+        title: "Lead DevOps Engineer",
+        company: {
+          name: "McAfee",
+          image: "/images/mcafee_logo.webp",
+          url: "https://www.mcafee.com/",
+        },
+        date: "2026 - Present",
+      },
+      {
         title: "Senior Staff Software Engineer",
         company: {
           name: "WP Engine",
