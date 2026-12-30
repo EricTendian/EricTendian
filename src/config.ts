@@ -87,12 +87,12 @@ export const homePageContent: HomePageContent = {
   seo: {
     title: "Eric Tendian",
     description:
-      "Eric Tendian is the founder of CrimeIsDown.com and a Senior Staff Software Engineer at WP Engine.",
+      "Eric Tendian is the founder of CrimeIsDown.com and a Lead DevOps Engineer at McAfee.",
     image: identity.logo,
   },
-  role: "Full-Stack Engineer",
+  role: "Lead DevOps Engineer",
   description:
-    `Fearlessly & relentlessly curious. Senior Staff Software Engineer (Platform/Deploy) at <a href="https://wpengine.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">WP Engine</a>. Founder of <a href="https://crimeisdown.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">CrimeIsDown.com</a>. Nothing is impossible.`,
+    `Fearlessly & relentlessly curious. Lead DevOps Engineer at <a href="https://www.mcafee.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">McAfee</a>. Founder of <a href="https://crimeisdown.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">CrimeIsDown.com</a>. Nothing is impossible.`,
   socialLinks: socialLinks,
   links: [
     {
@@ -111,7 +111,7 @@ export const aboutPageContent: AboutPageContent = {
   seo: {
     title: "About | Eric Tendian",
     description:
-      "Eric Tendian is the founder of CrimeIsDown.com and a Senior Staff Software Engineer at WP Engine.",
+      "Eric Tendian is the founder of CrimeIsDown.com and a Lead DevOps Engineer at McAfee.",
     image: identity.logo,
   },
   subtitle: "Hi there!",
@@ -123,7 +123,7 @@ things work ever since I could hold a screwdriver, and aren’t afraid to get my
 open source project while finding the root cause of a bug that only can be reproduced on Tuesdays under a full moon while doing
 a handstand.
 <br><br>
-I currently work at <a href="https://wpengine.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">WP Engine</a> as a Senior Staff Software Engineer on the Deploy team. Previously I worked at <a href="https://www.packback.co/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">Packback</a>, an EdTech startup where I joined as engineer #2 and built and scaled their product. On the side I maintain a police scanner site
+I currently work at <a href="https://www.mcafee.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">McAfee</a> as a Lead DevOps Engineer. Previously, I was a Senior Staff Software Engineer at <a href="https://wpengine.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">WP Engine</a>, serving as tech lead of a release engineering team. Before that, I worked at <a href="https://www.packback.co/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">Packback</a>, an EdTech startup where I joined as engineer #2 and built and scaled their product. On the side I maintain a police scanner site
 called <a href="https://crimeisdown.com/" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">CrimeIsDown.com</a> whose code is available <a href="https://github.com/CrimeIsDown" class="font-semibold hover:!opacity-60 transition-opacity" target="_blank">@CrimeIsDown</a>.
 I get to do some cool stuff with software-defined radios there.`, // Markdown is supported
     image_l: {
@@ -145,7 +145,7 @@ I get to do some cool stuff with software-defined radios there.`, // Markdown is
           image: "/images/wpengine_logo.webp",
           url: "https://wpengine.com/",
         },
-        date: "2022 - Present",
+        date: "2022 - 2026",
       },
       {
         title: "Principal Software Engineer",
